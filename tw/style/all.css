@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+
+/* cabeçalho*/
+ header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid white;
+ }
+
+ main{
+    display: flex;
+    gap: 15px;
+    padding: 30px;
+    justify-content: space-between;
+ }
+ 
+ .menu{
+    flex: 1;
+    max-width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+ }
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 10px;
+    border-radius: 220;
+ }
+
+.menu a:hover{
+    background: #1d98eb;
+}
+
+#botao{
+    background-color: rgb(46, 161, 238);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+#Perfil{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#Perfil img{
+    border-radius: 50px;
+}
+
